@@ -2,6 +2,15 @@
  "transfers": [
   {
    "date": "2026-12-22",
+   "player": "SlapShot",
+   "discordId": "1234248142828998667",
+   "from": "",
+   "to": "t4",
+   "type": "Sign",
+   "fee": 3500000
+  },
+  {
+   "date": "2026-12-22",
    "player": "Hetrem",
    "discordId": "1355215021906329735",
    "from": "t4",
@@ -71,6 +80,23 @@
    "avatar": "https://cdn.discordapp.com/avatars/651450147712008192/9fa3f16a0a453ecdd2a3cc4439c0b838.png?size=256"
   },
   {
+   "id": "1234248142828998667",
+   "discordId": "1234248142828998667",
+   "name": "SlapShot",
+   "team": "t4",
+   "log": [],
+   "position": "RD",
+   "gp": 0,
+   "series": 0,
+   "goals": 0,
+   "assists": 0,
+   "wage": 3500000,
+   "awards": [],
+   "country": "SK",
+   "number": 99,
+   "avatar": "https://cdn.discordapp.com/avatars/1234248142828998667/182505f2cee92568e1170ddc00c40015.png?size=256"
+  },
+  {
    "id": "1355215021906329735",
    "discordId": "1355215021906329735",
    "name": "Hetrem",
@@ -136,11 +162,19 @@
    "color": "#f3d38a",
    "gm": "Pooley",
    "finance": {
-    "balance": 96500000,
+    "balance": 93000000,
     "wageCap": 100000000,
-    "wages": 25000000
+    "wages": 28500000
    },
    "transfers": [
+    {
+     "date": "2026-12-22",
+     "player": "SlapShot",
+     "from": "Free agents",
+     "to": "YTUJG",
+     "type": "Sign",
+     "fee": 3500000
+    },
     {
      "date": "2026-12-22",
      "player": "Hetrem",
