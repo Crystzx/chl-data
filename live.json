@@ -1,1 +1,44 @@
-{}
+{
+ "season": {
+  "groups": [
+   "A",
+   "B"
+  ],
+  "seriesLength": 1,
+  "rounds": 1,
+  "pointsWin": 2,
+  "pointsOtWin": 2,
+  "pointsOtLoss": 1
+ },
+ "clubs": [
+  {
+   "id": "t4",
+   "name": "wershh",
+   "short": "YTUJG",
+   "abbr": "YTUJG",
+   "group": "A",
+   "country": "",
+   "flag": "",
+   "color": "#f3d38a",
+   "gm": "Crystzx",
+   "transfers": []
+  }
+ ],
+ "players": [
+  {
+   "id": "651450147712008192",
+   "discordId": "651450147712008192",
+   "name": "Crystzx",
+   "team": "t4",
+   "position": "",
+   "gp": 1,
+   "series": 1,
+   "goals": 0,
+   "assists": 0,
+   "avatar": "https://cdn.discordapp.com/avatars/651450147712008192/9fa3f16a0a453ecdd2a3cc4439c0b838.png?size=256"
+  }
+ ],
+ "fixtures": [],
+ "results": {},
+ "playoffs": []
+}
