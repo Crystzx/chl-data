@@ -30,6 +30,93 @@
   "pointsOtWin": 2,
   "pointsOtLoss": 1
  },
+ "players": [
+  {
+   "id": "651450147712008192",
+   "discordId": "651450147712008192",
+   "name": "Pooley",
+   "team": "t4",
+   "log": [
+    {
+     "opponent": "?",
+     "result": "W 2–0",
+     "date": "2026-12-20",
+     "goals": 0,
+     "assists": 0
+    }
+   ],
+   "position": "C",
+   "gp": 1,
+   "series": 1,
+   "goals": 0,
+   "assists": 0,
+   "wage": 25000000,
+   "awards": [
+    {
+     "name": "Champion",
+     "season": "1",
+     "note": ""
+    }
+   ],
+   "ovr": 90,
+   "country": "SE",
+   "number": 12,
+   "avatar": "https://cdn.discordapp.com/avatars/651450147712008192/9fa3f16a0a453ecdd2a3cc4439c0b838.png?size=256"
+  },
+  {
+   "id": "1355215021906329735",
+   "discordId": "1355215021906329735",
+   "name": "Hetrem",
+   "team": "t5",
+   "log": [],
+   "position": "LW",
+   "gp": 0,
+   "series": 0,
+   "goals": 0,
+   "assists": 0,
+   "wage": 3500000,
+   "awards": [],
+   "country": "DE",
+   "number": 71,
+   "avatar": "https://cdn.discordapp.com/avatars/1355215021906329735/c28d3962e672e6c32f6faa4e846c5a09.png?size=256"
+  },
+  {
+   "id": "963041020273098782",
+   "discordId": "963041020273098782",
+   "name": "xxMILOxx",
+   "team": "",
+   "log": [],
+   "position": "G",
+   "gp": 0,
+   "series": 0,
+   "goals": 0,
+   "assists": 0,
+   "wage": 0,
+   "awards": [],
+   "country": "DE",
+   "number": 18,
+   "avatar": "https://cdn.discordapp.com/avatars/963041020273098782/34238630a33389ab08be292affd06885.png?size=256"
+  }
+ ],
+ "fixtures": [
+  {
+   "id": "m2",
+   "group": "A",
+   "round": 1,
+   "home": "t5",
+   "away": "t4",
+   "leg": 1
+  }
+ ],
+ "results": {
+  "m2": {
+   "date": "2026-12-22T21:03:00Z",
+   "home": 1,
+   "away": 2,
+   "overtime": true
+  }
+ },
+ "playoffs": [],
  "clubs": [
   {
    "id": "t4",
@@ -84,65 +171,5 @@
    "transfers": [],
    "logo": "https://raw.githubusercontent.com/crystzx/chl-data/main/logos/5.png?v=88cb28b1"
   }
- ],
- "players": [
-  {
-   "id": "651450147712008192",
-   "discordId": "651450147712008192",
-   "name": "Pooley",
-   "team": "t4",
-   "position": "C",
-   "gp": 1,
-   "series": 1,
-   "goals": 0,
-   "assists": 0,
-   "wage": 25000000,
-   "awards": [
-    {
-     "name": "Champion",
-     "season": "1",
-     "note": ""
-    }
-   ],
-   "ovr": 90,
-   "country": "SE",
-   "number": 12,
-   "avatar": "https://cdn.discordapp.com/avatars/651450147712008192/9fa3f16a0a453ecdd2a3cc4439c0b838.png?size=256"
-  },
-  {
-   "id": "1355215021906329735",
-   "discordId": "1355215021906329735",
-   "name": "Hetrem",
-   "team": "t5",
-   "position": "LW",
-   "gp": 0,
-   "series": 0,
-   "goals": 0,
-   "assists": 0,
-   "wage": 3500000,
-   "awards": [],
-   "country": "DE",
-   "number": 71,
-   "avatar": "https://cdn.discordapp.com/avatars/1355215021906329735/c28d3962e672e6c32f6faa4e846c5a09.png?size=256"
-  }
- ],
- "fixtures": [
-  {
-   "id": "m2",
-   "group": "A",
-   "round": 1,
-   "home": "t5",
-   "away": "t4",
-   "leg": 1
-  }
- ],
- "results": {
-  "m2": {
-   "date": "2026-12-22T21:03:00Z",
-   "home": 1,
-   "away": 2,
-   "overtime": true
-  }
- },
- "playoffs": []
+ ]
 }
