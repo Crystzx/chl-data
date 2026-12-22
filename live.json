@@ -71,7 +71,7 @@
    "name": "HV71",
    "short": "HV71",
    "abbr": "HV71",
-   "group": "",
+   "group": "A",
    "country": "",
    "flag": "",
    "color": "#f3d38a",
@@ -126,7 +126,20 @@
    "avatar": "https://cdn.discordapp.com/avatars/1355215021906329735/c28d3962e672e6c32f6faa4e846c5a09.png?size=256"
   }
  ],
- "fixtures": [],
- "results": {},
+ "fixtures": [
+  {
+   "id": "m2",
+   "group": "A",
+   "round": 1,
+   "home": "t5",
+   "away": "t4",
+   "leg": 1
+  }
+ ],
+ "results": {
+  "m2": {
+   "date": ""
+  }
+ },
  "playoffs": []
 }
