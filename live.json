@@ -4,6 +4,15 @@
    "date": "2026-12-22",
    "player": "SlapShot",
    "discordId": "1234248142828998667",
+   "from": "t4",
+   "to": "t5",
+   "type": "Buyout",
+   "fee": 12550000
+  },
+  {
+   "date": "2026-12-22",
+   "player": "SlapShot",
+   "discordId": "1234248142828998667",
    "from": "",
    "to": "t4",
    "type": "Sign",
@@ -83,7 +92,7 @@
    "id": "1234248142828998667",
    "discordId": "1234248142828998667",
    "name": "SlapShot",
-   "team": "t4",
+   "team": "t5",
    "log": [],
    "position": "RD",
    "gp": 0,
@@ -162,11 +171,19 @@
    "color": "#f3d38a",
    "gm": "Pooley",
    "finance": {
-    "balance": 93000000,
+    "balance": 105550000,
     "wageCap": 100000000,
-    "wages": 28500000
+    "wages": 25000000
    },
    "transfers": [
+    {
+     "date": "2026-12-22",
+     "player": "SlapShot",
+     "from": "YTUJG",
+     "to": "HV71",
+     "type": "Buyout",
+     "fee": 12550000
+    },
     {
      "date": "2026-12-22",
      "player": "SlapShot",
@@ -205,11 +222,20 @@
    "color": "#f3d38a",
    "gm": "Hetrem",
    "finance": {
-    "balance": 100000000,
+    "balance": 87450000,
     "wageCap": 100000000,
-    "wages": 3500000
+    "wages": 7000000
    },
-   "transfers": [],
+   "transfers": [
+    {
+     "date": "2026-12-22",
+     "player": "SlapShot",
+     "from": "YTUJG",
+     "to": "HV71",
+     "type": "Buyout",
+     "fee": 12550000
+    }
+   ],
    "logo": "https://raw.githubusercontent.com/crystzx/chl-data/main/logos/5.png?v=88cb28b1"
   }
  ]
