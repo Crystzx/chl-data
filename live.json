@@ -20,7 +20,7 @@
    "country": "",
    "flag": "",
    "color": "#f3d38a",
-   "gm": "Crystzx",
+   "gm": "Pooley",
    "transfers": []
   }
  ],
@@ -28,13 +28,14 @@
   {
    "id": "651450147712008192",
    "discordId": "651450147712008192",
-   "name": "Crystzx",
+   "name": "Pooley",
    "team": "t4",
-   "position": "",
+   "position": "C",
    "gp": 1,
    "series": 1,
    "goals": 0,
    "assists": 0,
+   "number": 12,
    "avatar": "https://cdn.discordapp.com/avatars/651450147712008192/9fa3f16a0a453ecdd2a3cc4439c0b838.png?size=256"
   }
  ],
