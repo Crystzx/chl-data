@@ -1,15 +1,1 @@
-{
- "avatarRing": "team",
- "bannerRing": "team",
- "font": "classic",
- "effect": "plain",
- "color1": "#ffffff",
- "color2": "#f3d38a",
- "icon": "",
- "bio": "",
- "team": "",
- "twitch": "",
- "youtube": "",
- "avatar": "",
- "banner": "https://raw.githubusercontent.com/crystzx/chl-data/main/profiles/651450147712008192-banner.webp?v=1797946464211"
-}
+{"avatarRing": "team", "bannerRing": "team", "font": "arena", "effect": "neon", "color1": "#fff3c4", "color2": "#e0a526", "icon": "🏆", "bio": "", "team": "", "preset": "arena", "twitch": "", "youtube": "", "avatar": "", "banner": ""}
