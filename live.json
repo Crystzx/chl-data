@@ -36,7 +36,13 @@
    "goals": 0,
    "assists": 0,
    "wage": 25000000,
-   "awards": [],
+   "awards": [
+    {
+     "name": "Champion",
+     "season": "1",
+     "note": ""
+    }
+   ],
    "ovr": 90,
    "country": "SE",
    "number": 12,
