@@ -1,12 +1,32 @@
 {
+ "transfers": [
+  {
+   "date": "2026-12-22",
+   "player": "Hetrem",
+   "discordId": "1355215021906329735",
+   "from": "t4",
+   "to": "",
+   "type": "Release",
+   "fee": 0
+  },
+  {
+   "date": "2026-12-22",
+   "player": "Hetrem",
+   "discordId": "1355215021906329735",
+   "from": "",
+   "to": "t4",
+   "type": "Sign",
+   "fee": 3500000
+  }
+ ],
  "season": {
   "groups": [
    "A",
    "B"
   ],
-  "seriesLength": 1,
+  "seriesLength": 3,
   "rounds": 1,
-  "pointsWin": 2,
+  "pointsWin": 3,
   "pointsOtWin": 2,
   "pointsOtLoss": 1
  },
@@ -21,20 +41,27 @@
    "flag": "",
    "color": "#f3d38a",
    "gm": "Pooley",
+   "finance": {
+    "balance": 96500000,
+    "wageCap": 100000000,
+    "wages": 25000000
+   },
    "transfers": [
     {
      "date": "2026-12-22",
      "player": "Hetrem",
      "from": "YTUJG",
      "to": "Free agents",
-     "type": "Release"
+     "type": "Release",
+     "fee": 0
     },
     {
      "date": "2026-12-22",
      "player": "Hetrem",
      "from": "Free agents",
      "to": "YTUJG",
-     "type": "Sign"
+     "type": "Sign",
+     "fee": 3500000
     }
    ],
    "logo": "https://raw.githubusercontent.com/crystzx/chl-data/main/logos/4.png?v=c44ccf93"
