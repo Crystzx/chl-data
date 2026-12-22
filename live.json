@@ -38,6 +38,13 @@
    "team": "t4",
    "log": [
     {
+     "opponent": "HV71",
+     "result": "W 2–0",
+     "date": "2026-12-22",
+     "goals": 1,
+     "assists": 1
+    },
+    {
      "opponent": "?",
      "result": "W 2–0",
      "date": "2026-12-20",
@@ -46,10 +53,10 @@
     }
    ],
    "position": "C",
-   "gp": 1,
-   "series": 1,
-   "goals": 0,
-   "assists": 0,
+   "gp": 2,
+   "series": 2,
+   "goals": 1,
+   "assists": 1,
    "wage": 25000000,
    "awards": [
     {
@@ -110,7 +117,10 @@
  ],
  "results": {
   "m3": {
-   "date": "2026-12-22T21:28:00Z"
+   "date": "2026-12-22T21:28:00Z",
+   "home": 0,
+   "away": 2,
+   "overtime": false
   }
  },
  "playoffs": [],
