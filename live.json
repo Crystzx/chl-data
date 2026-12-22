@@ -21,7 +21,15 @@
    "flag": "",
    "color": "#f3d38a",
    "gm": "Pooley",
-   "transfers": [],
+   "transfers": [
+    {
+     "date": "2026-12-22",
+     "player": "Hetrem",
+     "from": "Free agents",
+     "to": "YTUJG",
+     "type": "Sign"
+    }
+   ],
    "logo": "https://raw.githubusercontent.com/crystzx/chl-data/main/logos/4.png?v=c44ccf93"
   }
  ],
@@ -48,6 +56,22 @@
    "country": "SE",
    "number": 12,
    "avatar": "https://cdn.discordapp.com/avatars/651450147712008192/9fa3f16a0a453ecdd2a3cc4439c0b838.png?size=256"
+  },
+  {
+   "id": "1355215021906329735",
+   "discordId": "1355215021906329735",
+   "name": "Hetrem",
+   "team": "t4",
+   "position": "LW",
+   "gp": 0,
+   "series": 0,
+   "goals": 0,
+   "assists": 0,
+   "wage": 3500000,
+   "awards": [],
+   "country": "DE",
+   "number": 71,
+   "avatar": "https://cdn.discordapp.com/avatars/1355215021906329735/c28d3962e672e6c32f6faa4e846c5a09.png?size=256"
   }
  ],
  "fixtures": [],
