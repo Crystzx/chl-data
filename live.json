@@ -60,21 +60,24 @@
      "result": "W 2–0",
      "date": "2026-12-23",
      "goals": 3,
-     "assists": 3
+     "assists": 3,
+     "match": "m4"
     },
     {
      "opponent": "HV71",
      "result": "W 2–0",
      "date": "2026-12-22",
      "goals": 1,
-     "assists": 1
+     "assists": 1,
+     "match": "m3"
     },
     {
      "opponent": "?",
      "result": "W 2–0",
      "date": "2026-12-20",
      "goals": 0,
-     "assists": 0
+     "assists": 0,
+     "match": "m1"
     }
    ],
    "position": "C",
@@ -173,13 +176,31 @@
    "date": "2026-12-22T21:28:00Z",
    "home": 0,
    "away": 2,
-   "overtime": false
+   "overtime": false,
+   "scorers": [
+    {
+     "id": "651450147712008192",
+     "name": "Pooley",
+     "team": "t4",
+     "g": 1,
+     "a": 1
+    }
+   ]
   },
   "m4": {
    "date": "2026-12-23T18:00:00Z",
    "home": 2,
    "away": 0,
-   "overtime": false
+   "overtime": false,
+   "scorers": [
+    {
+     "id": "651450147712008192",
+     "name": "Pooley",
+     "team": "t4",
+     "g": 3,
+     "a": 3
+    }
+   ]
   }
  },
  "playoffs": [],
