@@ -43,7 +43,7 @@
    "B"
   ],
   "seriesLength": 3,
-  "rounds": 1,
+  "rounds": 2,
   "pointsWin": 3,
   "pointsOtWin": 2,
   "pointsOtLoss": 1
@@ -151,6 +151,14 @@
    "home": "t5",
    "away": "t4",
    "leg": 1
+  },
+  {
+   "id": "m4",
+   "group": "A",
+   "round": 2,
+   "home": "t4",
+   "away": "t5",
+   "leg": 1
   }
  ],
  "results": {
@@ -159,6 +167,9 @@
    "home": 0,
    "away": 2,
    "overtime": false
+  },
+  "m4": {
+   "date": ""
   }
  },
  "playoffs": [],
