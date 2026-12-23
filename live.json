@@ -58,6 +58,13 @@
     {
      "opponent": "HV71",
      "result": "W 2–0",
+     "date": "2026-12-23",
+     "goals": 3,
+     "assists": 3
+    },
+    {
+     "opponent": "HV71",
+     "result": "W 2–0",
      "date": "2026-12-22",
      "goals": 1,
      "assists": 1
@@ -71,10 +78,10 @@
     }
    ],
    "position": "C",
-   "gp": 2,
-   "series": 2,
-   "goals": 1,
-   "assists": 1,
+   "gp": 3,
+   "series": 3,
+   "goals": 4,
+   "assists": 4,
    "wage": 25000000,
    "awards": [
     {
@@ -170,10 +177,9 @@
   },
   "m4": {
    "date": "2026-12-23T18:00:00Z",
-   "proposal": {
-    "at": "2026-12-24T19:00:00Z",
-    "by": "t4"
-   }
+   "home": 2,
+   "away": 0,
+   "overtime": false
   }
  },
  "playoffs": [],
