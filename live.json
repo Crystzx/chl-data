@@ -2,6 +2,15 @@
  "transfers": [
   {
    "date": "2026-12-23",
+   "player": "rinkprincess",
+   "discordId": "1416796121702994021",
+   "from": "",
+   "to": "t6",
+   "type": "Sign",
+   "fee": 3500000
+  },
+  {
+   "date": "2026-12-23",
    "player": "DerRiddlbrimpft",
    "discordId": "1532385286191976659",
    "from": "",
@@ -147,6 +156,24 @@
    "avatar": "https://cdn.discordapp.com/avatars/519900636037382184/4a7fef908ad5083450c826f72a2b1c3f.png?size=256"
   },
   {
+   "id": "1416796121702994021",
+   "discordId": "1416796121702994021",
+   "name": "rinkprincess",
+   "team": "t6",
+   "log": [],
+   "position": "C",
+   "gp": 0,
+   "series": 0,
+   "goals": 0,
+   "assists": 0,
+   "wage": 3500000,
+   "awards": [],
+   "role": "player",
+   "country": "CZ",
+   "number": 11,
+   "avatar": "https://cdn.discordapp.com/avatars/1416796121702994021/9310b0abe6f6912e1d00995ff17d4a75.png?size=256"
+  },
+  {
    "id": "1532385286191976659",
    "discordId": "1532385286191976659",
    "name": "DerRiddlbrimpft",
@@ -272,23 +299,6 @@
    "country": "DE",
    "number": 71,
    "avatar": "https://cdn.discordapp.com/avatars/1355215021906329735/c28d3962e672e6c32f6faa4e846c5a09.png?size=256"
-  },
-  {
-   "id": "1416796121702994021",
-   "discordId": "1416796121702994021",
-   "name": "rinkprincess",
-   "team": "",
-   "log": [],
-   "position": "C",
-   "gp": 0,
-   "series": 0,
-   "goals": 0,
-   "assists": 0,
-   "wage": 0,
-   "awards": [],
-   "country": "CZ",
-   "number": 11,
-   "avatar": "https://cdn.discordapp.com/avatars/1416796121702994021/9310b0abe6f6912e1d00995ff17d4a75.png?size=256"
   }
  ],
  "fixtures": [],
@@ -310,11 +320,19 @@
    ],
    "lineups": {},
    "finance": {
-    "balance": 89500000,
+    "balance": 86000000,
     "wageCap": 100000000,
-    "wages": 14000000
+    "wages": 17500000
    },
    "transfers": [
+    {
+     "date": "2026-12-23",
+     "player": "rinkprincess",
+     "from": "Free agents",
+     "to": "KEC",
+     "type": "Sign",
+     "fee": 3500000
+    },
     {
      "date": "2026-12-23",
      "player": "DerRiddlbrimpft",
