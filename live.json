@@ -83,6 +83,7 @@
      "note": ""
     }
    ],
+   "role": "manager",
    "ovr": 90,
    "country": "SE",
    "number": 12,
@@ -101,6 +102,7 @@
    "assists": 0,
    "wage": 3500000,
    "awards": [],
+   "role": "player",
    "country": "SK",
    "number": 99,
    "avatar": "https://cdn.discordapp.com/avatars/1234248142828998667/182505f2cee92568e1170ddc00c40015.png?size=256"
@@ -118,6 +120,7 @@
    "assists": 0,
    "wage": 3500000,
    "awards": [],
+   "role": "manager",
    "country": "DE",
    "number": 71,
    "avatar": "https://cdn.discordapp.com/avatars/1355215021906329735/c28d3962e672e6c32f6faa4e846c5a09.png?size=256"
@@ -170,6 +173,10 @@
    "flag": "",
    "color": "#f3d38a",
    "gm": "Pooley",
+   "staff": [
+    "651450147712008192"
+   ],
+   "lineups": {},
    "finance": {
     "balance": 105550000,
     "wageCap": 100000000,
@@ -221,6 +228,10 @@
    "flag": "",
    "color": "#f3d38a",
    "gm": "Hetrem",
+   "staff": [
+    "1355215021906329735"
+   ],
+   "lineups": {},
    "finance": {
     "balance": 87450000,
     "wageCap": 100000000,
