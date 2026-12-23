@@ -4,7 +4,7 @@
    "date": "2026-12-22",
    "player": "SlapShot",
    "discordId": "1234248142828998667",
-   "from": "t4",
+   "from": "",
    "to": "",
    "type": "Buyout",
    "fee": 12550000
@@ -14,7 +14,7 @@
    "player": "SlapShot",
    "discordId": "1234248142828998667",
    "from": "",
-   "to": "t4",
+   "to": "",
    "type": "Sign",
    "fee": 3500000
   },
@@ -22,7 +22,7 @@
    "date": "2026-12-22",
    "player": "Hetrem",
    "discordId": "1355215021906329735",
-   "from": "t4",
+   "from": "",
    "to": "",
    "type": "Release",
    "fee": 0
@@ -32,7 +32,7 @@
    "player": "Hetrem",
    "discordId": "1355215021906329735",
    "from": "",
-   "to": "t4",
+   "to": "",
    "type": "Sign",
    "fee": 3500000
   }
@@ -53,39 +53,14 @@
    "id": "651450147712008192",
    "discordId": "651450147712008192",
    "name": "Pooley",
-   "team": "t4",
-   "log": [
-    {
-     "opponent": "?",
-     "result": "W 2–0",
-     "date": "2026-12-23",
-     "goals": 3,
-     "assists": 3,
-     "match": "m4"
-    },
-    {
-     "opponent": "?",
-     "result": "W 2–0",
-     "date": "2026-12-22",
-     "goals": 1,
-     "assists": 1,
-     "match": "m3"
-    },
-    {
-     "opponent": "?",
-     "result": "W 2–0",
-     "date": "2026-12-20",
-     "goals": 0,
-     "assists": 0,
-     "match": "m1"
-    }
-   ],
+   "team": "",
+   "log": [],
    "position": "C",
-   "gp": 3,
-   "series": 3,
-   "goals": 4,
-   "assists": 4,
-   "wage": 25000000,
+   "gp": 0,
+   "series": 0,
+   "goals": 0,
+   "assists": 0,
+   "wage": 0,
    "awards": [
     {
      "name": "Champion",
@@ -93,7 +68,6 @@
      "note": ""
     }
    ],
-   "role": "manager",
    "ovr": 90,
    "country": "SE",
    "number": 12,
@@ -153,62 +127,5 @@
  ],
  "fixtures": [],
  "results": {},
- "playoffs": [],
- "clubs": [
-  {
-   "id": "t4",
-   "name": "wershh",
-   "short": "YTUJG",
-   "abbr": "YTUJG",
-   "group": "A",
-   "country": "",
-   "flag": "",
-   "color": "#f3d38a",
-   "gm": "Pooley",
-   "staff": [
-    "651450147712008192"
-   ],
-   "lineups": {},
-   "finance": {
-    "balance": 105550000,
-    "wageCap": 100000000,
-    "wages": 25000000
-   },
-   "transfers": [
-    {
-     "date": "2026-12-22",
-     "player": "SlapShot",
-     "from": "YTUJG",
-     "to": "Free agents",
-     "type": "Buyout",
-     "fee": 12550000
-    },
-    {
-     "date": "2026-12-22",
-     "player": "SlapShot",
-     "from": "Free agents",
-     "to": "YTUJG",
-     "type": "Sign",
-     "fee": 3500000
-    },
-    {
-     "date": "2026-12-22",
-     "player": "Hetrem",
-     "from": "YTUJG",
-     "to": "Free agents",
-     "type": "Release",
-     "fee": 0
-    },
-    {
-     "date": "2026-12-22",
-     "player": "Hetrem",
-     "from": "Free agents",
-     "to": "YTUJG",
-     "type": "Sign",
-     "fee": 3500000
-    }
-   ],
-   "logo": "https://raw.githubusercontent.com/crystzx/chl-data/main/logos/4.png?v=c44ccf93"
-  }
- ]
+ "playoffs": []
 }
