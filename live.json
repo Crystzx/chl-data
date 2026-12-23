@@ -50,6 +50,22 @@
  },
  "players": [
   {
+   "id": "431537091294265344",
+   "discordId": "431537091294265344",
+   "name": "Blizzy",
+   "team": "t8",
+   "log": [],
+   "position": "",
+   "gp": 0,
+   "series": 0,
+   "goals": 0,
+   "assists": 0,
+   "wage": 3500000,
+   "awards": [],
+   "role": "manager",
+   "avatar": "https://cdn.discordapp.com/avatars/431537091294265344/281b447d1f066360c1e7098a805cf14e.png?size=256"
+  },
+  {
    "id": "519900636037382184",
    "discordId": "519900636037382184",
    "name": "Gulan",
@@ -185,6 +201,28 @@
    },
    "transfers": [],
    "logo": "https://raw.githubusercontent.com/crystzx/chl-data/main/logos/6.png?v=12bb74f5"
+  },
+  {
+   "id": "t8",
+   "name": "SC Bern",
+   "short": "SCB",
+   "abbr": "SCB",
+   "group": "",
+   "country": "",
+   "flag": "",
+   "color": "#e0b008",
+   "gm": "Blizzy",
+   "staff": [
+    "431537091294265344"
+   ],
+   "lineups": {},
+   "finance": {
+    "balance": 100000000,
+    "wageCap": 100000000,
+    "wages": 3500000
+   },
+   "transfers": [],
+   "logo": "https://raw.githubusercontent.com/crystzx/chl-data/main/logos/8.png?v=9b8ec0c9"
   }
  ]
 }
