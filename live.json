@@ -5,7 +5,7 @@
    "player": "SlapShot",
    "discordId": "1234248142828998667",
    "from": "t4",
-   "to": "t5",
+   "to": "",
    "type": "Buyout",
    "fee": 12550000
   },
@@ -43,7 +43,7 @@
    "B"
   ],
   "seriesLength": 3,
-  "rounds": 2,
+  "rounds": 1,
   "pointsWin": 3,
   "pointsOtWin": 2,
   "pointsOtLoss": 1
@@ -56,7 +56,7 @@
    "team": "t4",
    "log": [
     {
-     "opponent": "HV71",
+     "opponent": "?",
      "result": "W 2–0",
      "date": "2026-12-23",
      "goals": 3,
@@ -64,7 +64,7 @@
      "match": "m4"
     },
     {
-     "opponent": "HV71",
+     "opponent": "?",
      "result": "W 2–0",
      "date": "2026-12-22",
      "goals": 1,
@@ -100,42 +100,6 @@
    "avatar": "https://cdn.discordapp.com/avatars/651450147712008192/9fa3f16a0a453ecdd2a3cc4439c0b838.png?size=256"
   },
   {
-   "id": "1234248142828998667",
-   "discordId": "1234248142828998667",
-   "name": "SlapShot",
-   "team": "t5",
-   "log": [],
-   "position": "RD",
-   "gp": 0,
-   "series": 0,
-   "goals": 0,
-   "assists": 0,
-   "wage": 3500000,
-   "awards": [],
-   "role": "player",
-   "country": "SK",
-   "number": 99,
-   "avatar": "https://cdn.discordapp.com/avatars/1234248142828998667/182505f2cee92568e1170ddc00c40015.png?size=256"
-  },
-  {
-   "id": "1355215021906329735",
-   "discordId": "1355215021906329735",
-   "name": "Hetrem",
-   "team": "t5",
-   "log": [],
-   "position": "LW",
-   "gp": 0,
-   "series": 0,
-   "goals": 0,
-   "assists": 0,
-   "wage": 3500000,
-   "awards": [],
-   "role": "manager",
-   "country": "DE",
-   "number": 71,
-   "avatar": "https://cdn.discordapp.com/avatars/1355215021906329735/c28d3962e672e6c32f6faa4e846c5a09.png?size=256"
-  },
-  {
    "id": "963041020273098782",
    "discordId": "963041020273098782",
    "name": "xxMILOxx",
@@ -151,58 +115,44 @@
    "country": "DE",
    "number": 18,
    "avatar": "https://cdn.discordapp.com/avatars/963041020273098782/34238630a33389ab08be292affd06885.png?size=256"
-  }
- ],
- "fixtures": [
-  {
-   "id": "m3",
-   "group": "A",
-   "round": 1,
-   "home": "t5",
-   "away": "t4",
-   "leg": 1
   },
   {
-   "id": "m4",
-   "group": "A",
-   "round": 2,
-   "home": "t4",
-   "away": "t5",
-   "leg": 1
+   "id": "1234248142828998667",
+   "discordId": "1234248142828998667",
+   "name": "SlapShot",
+   "team": "",
+   "log": [],
+   "position": "RD",
+   "gp": 0,
+   "series": 0,
+   "goals": 0,
+   "assists": 0,
+   "wage": 0,
+   "awards": [],
+   "country": "SK",
+   "number": 99,
+   "avatar": "https://cdn.discordapp.com/avatars/1234248142828998667/182505f2cee92568e1170ddc00c40015.png?size=256"
+  },
+  {
+   "id": "1355215021906329735",
+   "discordId": "1355215021906329735",
+   "name": "Hetrem",
+   "team": "",
+   "log": [],
+   "position": "LW",
+   "gp": 0,
+   "series": 0,
+   "goals": 0,
+   "assists": 0,
+   "wage": 0,
+   "awards": [],
+   "country": "DE",
+   "number": 71,
+   "avatar": "https://cdn.discordapp.com/avatars/1355215021906329735/c28d3962e672e6c32f6faa4e846c5a09.png?size=256"
   }
  ],
- "results": {
-  "m3": {
-   "date": "2026-12-22T21:28:00Z",
-   "home": 0,
-   "away": 2,
-   "overtime": false,
-   "scorers": [
-    {
-     "id": "651450147712008192",
-     "name": "Pooley",
-     "team": "t4",
-     "g": 1,
-     "a": 1
-    }
-   ]
-  },
-  "m4": {
-   "date": "2026-12-23T18:00:00Z",
-   "home": 2,
-   "away": 0,
-   "overtime": false,
-   "scorers": [
-    {
-     "id": "651450147712008192",
-     "name": "Pooley",
-     "team": "t4",
-     "g": 3,
-     "a": 3
-    }
-   ]
-  }
- },
+ "fixtures": [],
+ "results": {},
  "playoffs": [],
  "clubs": [
   {
@@ -229,7 +179,7 @@
      "date": "2026-12-22",
      "player": "SlapShot",
      "from": "YTUJG",
-     "to": "HV71",
+     "to": "Free agents",
      "type": "Buyout",
      "fee": 12550000
     },
@@ -259,37 +209,6 @@
     }
    ],
    "logo": "https://raw.githubusercontent.com/crystzx/chl-data/main/logos/4.png?v=c44ccf93"
-  },
-  {
-   "id": "t5",
-   "name": "HV71",
-   "short": "HV71",
-   "abbr": "HV71",
-   "group": "A",
-   "country": "",
-   "flag": "",
-   "color": "#f3d38a",
-   "gm": "Hetrem",
-   "staff": [
-    "1355215021906329735"
-   ],
-   "lineups": {},
-   "finance": {
-    "balance": 87450000,
-    "wageCap": 100000000,
-    "wages": 7000000
-   },
-   "transfers": [
-    {
-     "date": "2026-12-22",
-     "player": "SlapShot",
-     "from": "YTUJG",
-     "to": "HV71",
-     "type": "Buyout",
-     "fee": 12550000
-    }
-   ],
-   "logo": "https://raw.githubusercontent.com/crystzx/chl-data/main/logos/5.png?v=88cb28b1"
   }
  ]
 }
