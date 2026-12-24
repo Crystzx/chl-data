@@ -2,6 +2,15 @@
  "transfers": [
   {
    "date": "2026-12-24",
+   "player": "ᵃᵈᵈʸXⁿᵃᵗʸˢ",
+   "discordId": "1305114755299545118",
+   "from": "",
+   "to": "t6",
+   "type": "Sign",
+   "fee": 3500000
+  },
+  {
+   "date": "2026-12-24",
    "player": "OlkaPolka",
    "discordId": "1259089385295450122",
    "from": "",
@@ -183,6 +192,24 @@
    "avatar": "https://cdn.discordapp.com/avatars/1259089385295450122/7d201052f8be7cb0a5f96a81d9cd50aa.png?size=256"
   },
   {
+   "id": "1305114755299545118",
+   "discordId": "1305114755299545118",
+   "name": "ᵃᵈᵈʸXⁿᵃᵗʸˢ",
+   "team": "t6",
+   "log": [],
+   "position": "LW",
+   "gp": 0,
+   "series": 0,
+   "goals": 0,
+   "assists": 0,
+   "wage": 3500000,
+   "awards": [],
+   "role": "player",
+   "country": "CZ",
+   "number": 22,
+   "avatar": "https://cdn.discordapp.com/avatars/1305114755299545118/f244c07d5d915d58dbc822b1875c3769.png?size=256"
+  },
+  {
    "id": "1416796121702994021",
    "discordId": "1416796121702994021",
    "name": "rinkprincess",
@@ -311,23 +338,6 @@
    "avatar": "https://cdn.discordapp.com/avatars/1234248142828998667/182505f2cee92568e1170ddc00c40015.png?size=256"
   },
   {
-   "id": "1305114755299545118",
-   "discordId": "1305114755299545118",
-   "name": "ᵃᵈᵈʸXⁿᵃᵗʸˢ",
-   "team": "",
-   "log": [],
-   "position": "LW",
-   "gp": 0,
-   "series": 0,
-   "goals": 0,
-   "assists": 0,
-   "wage": 0,
-   "awards": [],
-   "country": "CZ",
-   "number": 22,
-   "avatar": "https://cdn.discordapp.com/avatars/1305114755299545118/f244c07d5d915d58dbc822b1875c3769.png?size=256"
-  },
-  {
    "id": "1355215021906329735",
    "discordId": "1355215021906329735",
    "name": "Hetrem",
@@ -394,15 +404,24 @@
    "color": "#ed0000",
    "gm": "Gulan",
    "staff": [
-    "519900636037382184"
+    "519900636037382184",
+    "1259089385295450122"
    ],
    "lineups": {},
    "finance": {
-    "balance": 82500000,
+    "balance": 79000000,
     "wageCap": 100000000,
-    "wages": 21000000
+    "wages": 24500000
    },
    "transfers": [
+    {
+     "date": "2026-12-24",
+     "player": "ᵃᵈᵈʸXⁿᵃᵗʸˢ",
+     "from": "Free agents",
+     "to": "KEC",
+     "type": "Sign",
+     "fee": 3500000
+    },
     {
      "date": "2026-12-24",
      "player": "OlkaPolka",
