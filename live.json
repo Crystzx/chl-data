@@ -2,6 +2,15 @@
  "transfers": [
   {
    "date": "2026-12-24",
+   "player": "RookybailerSH",
+   "discordId": "306131605813067778",
+   "from": "",
+   "to": "t8",
+   "type": "Sign",
+   "fee": 3500000
+  },
+  {
+   "date": "2026-12-24",
    "player": "Slappy",
    "discordId": "1514985828101787899",
    "from": "",
@@ -130,6 +139,24 @@
   "pointsOtLoss": 1
  },
  "players": [
+  {
+   "id": "306131605813067778",
+   "discordId": "306131605813067778",
+   "name": "RookybailerSH",
+   "team": "t8",
+   "log": [],
+   "position": "LD",
+   "gp": 0,
+   "series": 0,
+   "goals": 0,
+   "assists": 0,
+   "wage": 3500000,
+   "awards": [],
+   "role": "player",
+   "country": "CH",
+   "number": 88,
+   "avatar": "https://cdn.discordapp.com/avatars/306131605813067778/e90124de77faff6b30a90a659c7d5f82.png?size=256"
+  },
   {
    "id": "410459994040041472",
    "discordId": "410459994040041472",
@@ -325,23 +352,6 @@
    "country": "DE",
    "number": 15,
    "avatar": "https://cdn.discordapp.com/avatars/1532385286191976659/885f506e268d044c8bc0ec9c031ba9db.png?size=256"
-  },
-  {
-   "id": "306131605813067778",
-   "discordId": "306131605813067778",
-   "name": "RookybailerSH",
-   "team": "",
-   "log": [],
-   "position": "LD",
-   "gp": 0,
-   "series": 0,
-   "goals": 0,
-   "assists": 0,
-   "wage": 0,
-   "awards": [],
-   "country": "CH",
-   "number": 88,
-   "avatar": "https://cdn.discordapp.com/avatars/306131605813067778/e90124de77faff6b30a90a659c7d5f82.png?size=256"
   },
   {
    "id": "411919908910137345",
@@ -546,11 +556,19 @@
    "lineups": {},
    "statFixes": [],
    "finance": {
-    "balance": 89500000,
+    "balance": 86000000,
     "wageCap": 100000000,
-    "wages": 14000000
+    "wages": 17500000
    },
    "transfers": [
+    {
+     "date": "2026-12-24",
+     "player": "RookybailerSH",
+     "from": "Free agents",
+     "to": "SCB",
+     "type": "Sign",
+     "fee": 3500000
+    },
     {
      "date": "2026-12-24",
      "player": "Slappy",
