@@ -2,6 +2,15 @@
  "transfers": [
   {
    "date": "2026-12-24",
+   "player": "Luca",
+   "discordId": "411919908910137345",
+   "from": "",
+   "to": "t8",
+   "type": "Sign",
+   "fee": 3500000
+  },
+  {
+   "date": "2026-12-24",
    "player": "RookybailerSH",
    "discordId": "306131605813067778",
    "from": "",
@@ -174,6 +183,24 @@
    "country": "FI",
    "number": 13,
    "avatar": "https://cdn.discordapp.com/avatars/410459994040041472/a76a7a8be78ff8025e8f6b8be6f256cb.png?size=256"
+  },
+  {
+   "id": "411919908910137345",
+   "discordId": "411919908910137345",
+   "name": "Luca",
+   "team": "t8",
+   "log": [],
+   "position": "G",
+   "gp": 0,
+   "series": 0,
+   "goals": 0,
+   "assists": 0,
+   "wage": 3500000,
+   "awards": [],
+   "role": "player",
+   "country": "DE",
+   "number": 45,
+   "avatar": "https://cdn.discordapp.com/avatars/411919908910137345/316f00a6c83b9f91549de45fccc42cd1.png?size=256"
   },
   {
    "id": "431537091294265344",
@@ -354,23 +381,6 @@
    "avatar": "https://cdn.discordapp.com/avatars/1532385286191976659/885f506e268d044c8bc0ec9c031ba9db.png?size=256"
   },
   {
-   "id": "411919908910137345",
-   "discordId": "411919908910137345",
-   "name": "Luca",
-   "team": "",
-   "log": [],
-   "position": "G",
-   "gp": 0,
-   "series": 0,
-   "goals": 0,
-   "assists": 0,
-   "wage": 0,
-   "awards": [],
-   "country": "DE",
-   "number": 45,
-   "avatar": "https://cdn.discordapp.com/avatars/411919908910137345/316f00a6c83b9f91549de45fccc42cd1.png?size=256"
-  },
-  {
    "id": "651450147712008192",
    "discordId": "651450147712008192",
    "name": "Pooley",
@@ -444,6 +454,23 @@
    "country": "DE",
    "number": 71,
    "avatar": "https://cdn.discordapp.com/avatars/1355215021906329735/c28d3962e672e6c32f6faa4e846c5a09.png?size=256"
+  },
+  {
+   "id": "1503103155422888057",
+   "discordId": "1503103155422888057",
+   "name": "ZamboniJones",
+   "team": "",
+   "log": [],
+   "position": "C,LW,RW",
+   "gp": 0,
+   "series": 0,
+   "goals": 0,
+   "assists": 0,
+   "wage": 0,
+   "awards": [],
+   "country": "DE",
+   "number": 29,
+   "avatar": "https://cdn.discordapp.com/avatars/1503103155422888057/605586e49e4842fa15be4cf08238b6aa.png?size=256"
   },
   {
    "id": "1516462565239165058",
@@ -556,11 +583,19 @@
    "lineups": {},
    "statFixes": [],
    "finance": {
-    "balance": 86000000,
+    "balance": 82500000,
     "wageCap": 100000000,
-    "wages": 17500000
+    "wages": 21000000
    },
    "transfers": [
+    {
+     "date": "2026-12-24",
+     "player": "Luca",
+     "from": "Free agents",
+     "to": "SCB",
+     "type": "Sign",
+     "fee": 3500000
+    },
     {
      "date": "2026-12-24",
      "player": "RookybailerSH",
