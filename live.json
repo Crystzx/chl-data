@@ -2,6 +2,15 @@
  "transfers": [
   {
    "date": "2026-12-24",
+   "player": "Skiller",
+   "discordId": "517722102464249857",
+   "from": "",
+   "to": "t8",
+   "type": "Sign",
+   "fee": 3500000
+  },
+  {
+   "date": "2026-12-24",
    "player": "ᵃᵈᵈʸXⁿᵃᵗʸˢ",
    "discordId": "1305114755299545118",
    "from": "",
@@ -156,6 +165,24 @@
    "avatar": "https://cdn.discordapp.com/avatars/437563353116966932/1bdc4e20ef40b7395a943d37e2bcd9b1.png?size=256"
   },
   {
+   "id": "517722102464249857",
+   "discordId": "517722102464249857",
+   "name": "Skiller",
+   "team": "t8",
+   "log": [],
+   "position": "LW",
+   "gp": 0,
+   "series": 0,
+   "goals": 0,
+   "assists": 0,
+   "wage": 3500000,
+   "awards": [],
+   "role": "player",
+   "country": "CH",
+   "number": 4,
+   "avatar": "https://cdn.discordapp.com/avatars/517722102464249857/ded1b273e61a2f409983400fe5bf7f41.png?size=256"
+  },
+  {
    "id": "519900636037382184",
    "discordId": "519900636037382184",
    "name": "Gulan",
@@ -278,23 +305,6 @@
    "country": "DE",
    "number": 1,
    "avatar": "https://cdn.discordapp.com/avatars/509784916003782673/a_05d33701d9d91cf316022086035f8def.gif?size=256"
-  },
-  {
-   "id": "517722102464249857",
-   "discordId": "517722102464249857",
-   "name": "Skiller",
-   "team": "",
-   "log": [],
-   "position": "ATK",
-   "gp": 0,
-   "series": 0,
-   "goals": 0,
-   "assists": 0,
-   "wage": 0,
-   "awards": [],
-   "country": "CH",
-   "number": 4,
-   "avatar": "https://cdn.discordapp.com/avatars/517722102464249857/ded1b273e61a2f409983400fe5bf7f41.png?size=256"
   },
   {
    "id": "651450147712008192",
@@ -497,11 +507,20 @@
    ],
    "lineups": {},
    "finance": {
-    "balance": 100000000,
+    "balance": 96500000,
     "wageCap": 100000000,
-    "wages": 3500000
+    "wages": 7000000
    },
-   "transfers": [],
+   "transfers": [
+    {
+     "date": "2026-12-24",
+     "player": "Skiller",
+     "from": "Free agents",
+     "to": "SCB",
+     "type": "Sign",
+     "fee": 3500000
+    }
+   ],
    "logo": "https://raw.githubusercontent.com/crystzx/chl-data/main/logos/8.png?v=9b8ec0c9"
   }
  ]
