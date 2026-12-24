@@ -280,6 +280,23 @@
    "avatar": "https://cdn.discordapp.com/avatars/509784916003782673/a_05d33701d9d91cf316022086035f8def.gif?size=256"
   },
   {
+   "id": "517722102464249857",
+   "discordId": "517722102464249857",
+   "name": "Skiller",
+   "team": "",
+   "log": [],
+   "position": "ATK",
+   "gp": 0,
+   "series": 0,
+   "goals": 0,
+   "assists": 0,
+   "wage": 0,
+   "awards": [],
+   "country": "CH",
+   "number": 4,
+   "avatar": "https://cdn.discordapp.com/avatars/517722102464249857/ded1b273e61a2f409983400fe5bf7f41.png?size=256"
+  },
+  {
    "id": "651450147712008192",
    "discordId": "651450147712008192",
    "name": "Pooley",
