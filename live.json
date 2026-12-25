@@ -2,6 +2,15 @@
  "transfers": [
   {
    "date": "2026-12-25",
+   "player": "Gretzkyy",
+   "discordId": "1516462565239165058",
+   "from": "",
+   "to": "t9",
+   "type": "Sign",
+   "fee": 4000000
+  },
+  {
+   "date": "2026-12-25",
    "player": "Pooley",
    "discordId": "651450147712008192",
    "from": "t9",
@@ -381,6 +390,24 @@
    "avatar": "https://cdn.discordapp.com/avatars/1514985828101787899/c3275393dbc8d122598d973e1cc5bcc3.png?size=256"
   },
   {
+   "id": "1516462565239165058",
+   "discordId": "1516462565239165058",
+   "name": "Gretzkyy",
+   "team": "t9",
+   "log": [],
+   "position": "C",
+   "gp": 0,
+   "series": 0,
+   "goals": 0,
+   "assists": 0,
+   "wage": 3500000,
+   "awards": [],
+   "role": "player",
+   "country": "SK",
+   "number": 99,
+   "avatar": "https://cdn.discordapp.com/avatars/1516462565239165058/16ca7258111ed62c119cd640a169602c.png?size=256"
+  },
+  {
    "id": "1532385286191976659",
    "discordId": "1532385286191976659",
    "name": "DerRiddlbrimpft",
@@ -523,23 +550,6 @@
    "country": "DE",
    "number": 29,
    "avatar": "https://cdn.discordapp.com/avatars/1503103155422888057/605586e49e4842fa15be4cf08238b6aa.png?size=256"
-  },
-  {
-   "id": "1516462565239165058",
-   "discordId": "1516462565239165058",
-   "name": "Gretzkyy",
-   "team": "",
-   "log": [],
-   "position": "RW.LW,C,RD",
-   "gp": 0,
-   "series": 0,
-   "goals": 0,
-   "assists": 0,
-   "wage": 0,
-   "awards": [],
-   "country": "SK",
-   "number": 99,
-   "avatar": "https://cdn.discordapp.com/avatars/1516462565239165058/16ca7258111ed62c119cd640a169602c.png?size=256"
   }
  ],
  "fixtures": [],
@@ -699,11 +709,19 @@
    "lineups": {},
    "statFixes": [],
    "finance": {
-    "balance": 100000000,
+    "balance": 96000000,
     "wageCap": 100000000,
-    "wages": 3500000
+    "wages": 7000000
    },
    "transfers": [
+    {
+     "date": "2026-12-25",
+     "player": "Gretzkyy",
+     "from": "Free agents",
+     "to": "TAP",
+     "type": "Sign",
+     "fee": 4000000
+    },
     {
      "date": "2026-12-25",
      "player": "Pooley",
