@@ -2,6 +2,15 @@
  "transfers": [
   {
    "date": "2026-12-25",
+   "player": "red",
+   "discordId": "1502708339509825852",
+   "from": "",
+   "to": "t9",
+   "type": "Sign",
+   "fee": 5000000
+  },
+  {
+   "date": "2026-12-25",
    "player": "Gretzkyy",
    "discordId": "1516462565239165058",
    "from": "",
@@ -372,6 +381,24 @@
    "avatar": "https://cdn.discordapp.com/avatars/1416796121702994021/9310b0abe6f6912e1d00995ff17d4a75.png?size=256"
   },
   {
+   "id": "1502708339509825852",
+   "discordId": "1502708339509825852",
+   "name": "red",
+   "team": "t9",
+   "log": [],
+   "position": "LW",
+   "gp": 0,
+   "series": 0,
+   "goals": 0,
+   "assists": 0,
+   "wage": 3500000,
+   "awards": [],
+   "role": "player",
+   "country": "SK",
+   "number": 71,
+   "avatar": "https://cdn.discordapp.com/avatars/1502708339509825852/4c8de86347ca226652e04705af3da27c.png?size=256"
+  },
+  {
    "id": "1514985828101787899",
    "discordId": "1514985828101787899",
    "name": "Slappy",
@@ -516,23 +543,6 @@
    "country": "DE",
    "number": 71,
    "avatar": "https://cdn.discordapp.com/avatars/1355215021906329735/c28d3962e672e6c32f6faa4e846c5a09.png?size=256"
-  },
-  {
-   "id": "1502708339509825852",
-   "discordId": "1502708339509825852",
-   "name": "red",
-   "team": "",
-   "log": [],
-   "position": "LW",
-   "gp": 0,
-   "series": 0,
-   "goals": 0,
-   "assists": 0,
-   "wage": 0,
-   "awards": [],
-   "country": "SK",
-   "number": 71,
-   "avatar": "https://cdn.discordapp.com/avatars/1502708339509825852/4c8de86347ca226652e04705af3da27c.png?size=256"
   },
   {
    "id": "1503103155422888057",
@@ -709,11 +719,19 @@
    "lineups": {},
    "statFixes": [],
    "finance": {
-    "balance": 96000000,
+    "balance": 91000000,
     "wageCap": 100000000,
-    "wages": 7000000
+    "wages": 10500000
    },
    "transfers": [
+    {
+     "date": "2026-12-25",
+     "player": "red",
+     "from": "Free agents",
+     "to": "TAP",
+     "type": "Sign",
+     "fee": 5000000
+    },
     {
      "date": "2026-12-25",
      "player": "Gretzkyy",
