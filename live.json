@@ -203,6 +203,24 @@
    "avatar": "https://cdn.discordapp.com/avatars/306131605813067778/e90124de77faff6b30a90a659c7d5f82.png?size=256"
   },
   {
+   "id": "409710230004563970",
+   "discordId": "409710230004563970",
+   "name": "Johansson",
+   "team": "t11",
+   "log": [],
+   "position": "C",
+   "gp": 0,
+   "series": 0,
+   "goals": 0,
+   "assists": 0,
+   "wage": 3500000,
+   "awards": [],
+   "role": "manager",
+   "country": "SE",
+   "number": 90,
+   "avatar": "https://cdn.discordapp.com/avatars/409710230004563970/d38919a1b0f3e5c31c62ca519321c9ae.png?size=256"
+  },
+  {
    "id": "410459994040041472",
    "discordId": "410459994040041472",
    "name": "Elkkin",
@@ -528,6 +546,23 @@
    "avatar": "https://cdn.discordapp.com/avatars/1234248142828998667/182505f2cee92568e1170ddc00c40015.png?size=256"
   },
   {
+   "id": "1271456066554822743",
+   "discordId": "1271456066554822743",
+   "name": "Skipper",
+   "team": "",
+   "log": [],
+   "position": "G",
+   "gp": 0,
+   "series": 0,
+   "goals": 0,
+   "assists": 0,
+   "wage": 0,
+   "awards": [],
+   "country": "AT",
+   "number": 16,
+   "avatar": "https://cdn.discordapp.com/avatars/1271456066554822743/a2e1341a39644d45928339836e3c181d.png?size=256"
+  },
+  {
    "id": "1355215021906329735",
    "discordId": "1355215021906329735",
    "name": "Hetrem",
@@ -758,6 +793,29 @@
     }
    ],
    "logo": "https://raw.githubusercontent.com/crystzx/chl-data/main/logos/9.webp?v=ae3a820d"
+  },
+  {
+   "id": "t11",
+   "name": "Färjestad BK",
+   "short": "FBK",
+   "abbr": "FBK",
+   "group": "A",
+   "country": "",
+   "flag": "",
+   "color": "#009b5e",
+   "gm": "Johansson",
+   "staff": [
+    "409710230004563970"
+   ],
+   "lineups": {},
+   "statFixes": [],
+   "finance": {
+    "balance": 100000000,
+    "wageCap": 100000000,
+    "wages": 3500000
+   },
+   "transfers": [],
+   "logo": "https://raw.githubusercontent.com/crystzx/chl-data/main/logos/11.png?v=bf7d0ba6"
   }
  ]
 }
