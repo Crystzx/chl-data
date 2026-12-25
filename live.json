@@ -2,6 +2,15 @@
  "transfers": [
   {
    "date": "2026-12-25",
+   "player": "Lodin",
+   "discordId": "593179892519010344",
+   "from": "",
+   "to": "t11",
+   "type": "Sign",
+   "fee": 3500000
+  },
+  {
+   "date": "2026-12-25",
    "player": "Skipper",
    "discordId": "1271456066554822743",
    "from": "",
@@ -370,6 +379,24 @@
    "country": "CZ",
    "number": 34,
    "avatar": "https://cdn.discordapp.com/avatars/519900636037382184/4a7fef908ad5083450c826f72a2b1c3f.png?size=256"
+  },
+  {
+   "id": "593179892519010344",
+   "discordId": "593179892519010344",
+   "name": "Lodin",
+   "team": "t11",
+   "log": [],
+   "position": "LW",
+   "gp": 0,
+   "series": 0,
+   "goals": 0,
+   "assists": 0,
+   "wage": 3500000,
+   "awards": [],
+   "role": "player",
+   "country": "SE",
+   "number": 71,
+   "avatar": "https://cdn.discordapp.com/avatars/593179892519010344/a821950c74c1896b0657f361d17834de.png?size=256"
   },
   {
    "id": "931816164705845248",
@@ -882,11 +909,19 @@
    "lineups": {},
    "statFixes": [],
    "finance": {
-    "balance": 93000000,
+    "balance": 89500000,
     "wageCap": 100000000,
-    "wages": 10500000
+    "wages": 14000000
    },
    "transfers": [
+    {
+     "date": "2026-12-25",
+     "player": "Lodin",
+     "from": "Free agents",
+     "to": "FBK",
+     "type": "Sign",
+     "fee": 3500000
+    },
     {
      "date": "2026-12-25",
      "player": "Tårder",
