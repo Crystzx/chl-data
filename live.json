@@ -2,6 +2,24 @@
  "transfers": [
   {
    "date": "2026-12-25",
+   "player": "Tårder",
+   "discordId": "931816164705845248",
+   "from": "",
+   "to": "t11",
+   "type": "Sign",
+   "fee": 3500000
+  },
+  {
+   "date": "2026-12-25",
+   "player": "Zohorna",
+   "discordId": "932259186253905980",
+   "from": "",
+   "to": "t11",
+   "type": "Sign",
+   "fee": 3500000
+  },
+  {
+   "date": "2026-12-25",
    "player": "red",
    "discordId": "1502708339509825852",
    "from": "",
@@ -345,6 +363,42 @@
    "avatar": "https://cdn.discordapp.com/avatars/519900636037382184/4a7fef908ad5083450c826f72a2b1c3f.png?size=256"
   },
   {
+   "id": "931816164705845248",
+   "discordId": "931816164705845248",
+   "name": "Tårder",
+   "team": "t11",
+   "log": [],
+   "position": "G",
+   "gp": 0,
+   "series": 0,
+   "goals": 0,
+   "assists": 0,
+   "wage": 3500000,
+   "awards": [],
+   "role": "player",
+   "country": "SE",
+   "number": 1,
+   "avatar": "https://cdn.discordapp.com/avatars/931816164705845248/154d9b24fbb0b08858ac1bee762056f4.png?size=256"
+  },
+  {
+   "id": "932259186253905980",
+   "discordId": "932259186253905980",
+   "name": "Zohorna",
+   "team": "t11",
+   "log": [],
+   "position": "RD",
+   "gp": 0,
+   "series": 0,
+   "goals": 0,
+   "assists": 0,
+   "wage": 3500000,
+   "awards": [],
+   "role": "player",
+   "country": "SE",
+   "number": 67,
+   "avatar": "https://cdn.discordapp.com/avatars/932259186253905980/97fb58e6ce79e00596880c98878b24e2.png?size=256"
+  },
+  {
    "id": "1259089385295450122",
    "discordId": "1259089385295450122",
    "name": "OlkaPolka",
@@ -510,23 +564,6 @@
    "country": "SE",
    "number": 12,
    "avatar": "https://cdn.discordapp.com/avatars/651450147712008192/9fa3f16a0a453ecdd2a3cc4439c0b838.png?size=256"
-  },
-  {
-   "id": "932259186253905980",
-   "discordId": "932259186253905980",
-   "name": "Zohorna",
-   "team": "",
-   "log": [],
-   "position": "RD",
-   "gp": 0,
-   "series": 0,
-   "goals": 0,
-   "assists": 0,
-   "wage": 0,
-   "awards": [],
-   "country": "SE",
-   "number": 67,
-   "avatar": "https://cdn.discordapp.com/avatars/932259186253905980/97fb58e6ce79e00596880c98878b24e2.png?size=256"
   },
   {
    "id": "963041020273098782",
@@ -827,11 +864,28 @@
    "lineups": {},
    "statFixes": [],
    "finance": {
-    "balance": 100000000,
+    "balance": 93000000,
     "wageCap": 100000000,
-    "wages": 3500000
+    "wages": 10500000
    },
-   "transfers": [],
+   "transfers": [
+    {
+     "date": "2026-12-25",
+     "player": "Tårder",
+     "from": "Free agents",
+     "to": "FBK",
+     "type": "Sign",
+     "fee": 3500000
+    },
+    {
+     "date": "2026-12-25",
+     "player": "Zohorna",
+     "from": "Free agents",
+     "to": "FBK",
+     "type": "Sign",
+     "fee": 3500000
+    }
+   ],
    "logo": "https://raw.githubusercontent.com/crystzx/chl-data/main/logos/11.png?v=bf7d0ba6"
   }
  ]
