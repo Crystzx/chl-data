@@ -2,6 +2,15 @@
  "transfers": [
   {
    "date": "2026-12-25",
+   "player": "Skipper",
+   "discordId": "1271456066554822743",
+   "from": "",
+   "to": "t6",
+   "type": "Sign",
+   "fee": 3500000
+  },
+  {
+   "date": "2026-12-25",
    "player": "Tårder",
    "discordId": "931816164705845248",
    "from": "",
@@ -417,6 +426,24 @@
    "avatar": "https://cdn.discordapp.com/avatars/1259089385295450122/7d201052f8be7cb0a5f96a81d9cd50aa.png?size=256"
   },
   {
+   "id": "1271456066554822743",
+   "discordId": "1271456066554822743",
+   "name": "Skipper",
+   "team": "t6",
+   "log": [],
+   "position": "G",
+   "gp": 0,
+   "series": 0,
+   "goals": 0,
+   "assists": 0,
+   "wage": 3500000,
+   "awards": [],
+   "role": "player",
+   "country": "AT",
+   "number": 16,
+   "avatar": "https://cdn.discordapp.com/avatars/1271456066554822743/a2e1341a39644d45928339836e3c181d.png?size=256"
+  },
+  {
    "id": "1305114755299545118",
    "discordId": "1305114755299545118",
    "name": "ᵃᵈᵈʸXⁿᵃᵗʸˢ",
@@ -600,23 +627,6 @@
    "avatar": "https://cdn.discordapp.com/avatars/1234248142828998667/182505f2cee92568e1170ddc00c40015.png?size=256"
   },
   {
-   "id": "1271456066554822743",
-   "discordId": "1271456066554822743",
-   "name": "Skipper",
-   "team": "",
-   "log": [],
-   "position": "G",
-   "gp": 0,
-   "series": 0,
-   "goals": 0,
-   "assists": 0,
-   "wage": 0,
-   "awards": [],
-   "country": "AT",
-   "number": 16,
-   "avatar": "https://cdn.discordapp.com/avatars/1271456066554822743/a2e1341a39644d45928339836e3c181d.png?size=256"
-  },
-  {
    "id": "1355215021906329735",
    "discordId": "1355215021906329735",
    "name": "Hetrem",
@@ -672,11 +682,19 @@
    "lineups": {},
    "statFixes": [],
    "finance": {
-    "balance": 79000000,
+    "balance": 75500000,
     "wageCap": 100000000,
-    "wages": 24500000
+    "wages": 28000000
    },
    "transfers": [
+    {
+     "date": "2026-12-25",
+     "player": "Skipper",
+     "from": "Free agents",
+     "to": "KEC",
+     "type": "Sign",
+     "fee": 3500000
+    },
     {
      "date": "2026-12-24",
      "player": "ᵃᵈᵈʸXⁿᵃᵗʸˢ",
