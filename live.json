@@ -2,6 +2,15 @@
  "transfers": [
   {
    "date": "2026-12-25",
+   "player": "Julle",
+   "discordId": "900022807113658388",
+   "from": "",
+   "to": "t11",
+   "type": "Sign",
+   "fee": 3500000
+  },
+  {
+   "date": "2026-12-25",
    "player": "Lodin",
    "discordId": "593179892519010344",
    "from": "",
@@ -399,6 +408,24 @@
    "avatar": "https://cdn.discordapp.com/avatars/593179892519010344/a821950c74c1896b0657f361d17834de.png?size=256"
   },
   {
+   "id": "900022807113658388",
+   "discordId": "900022807113658388",
+   "name": "Julle",
+   "team": "t11",
+   "log": [],
+   "position": "LW",
+   "gp": 0,
+   "series": 0,
+   "goals": 0,
+   "assists": 0,
+   "wage": 3500000,
+   "awards": [],
+   "role": "player",
+   "country": "SE",
+   "number": 20,
+   "avatar": "https://cdn.discordapp.com/avatars/900022807113658388/3ccf4e400f5250c4c5c00a3685d5c6b3.png?size=256"
+  },
+  {
    "id": "931816164705845248",
    "discordId": "931816164705845248",
    "name": "Tårder",
@@ -635,23 +662,6 @@
    "country": "FR",
    "number": 63,
    "avatar": "https://cdn.discordapp.com/avatars/661116737273593858/72186828dca1377075be627145a72300.png?size=256"
-  },
-  {
-   "id": "900022807113658388",
-   "discordId": "900022807113658388",
-   "name": "Julle",
-   "team": "",
-   "log": [],
-   "position": "LW",
-   "gp": 0,
-   "series": 0,
-   "goals": 0,
-   "assists": 0,
-   "wage": 0,
-   "awards": [],
-   "country": "SE",
-   "number": 20,
-   "avatar": "https://cdn.discordapp.com/avatars/900022807113658388/3ccf4e400f5250c4c5c00a3685d5c6b3.png?size=256"
   },
   {
    "id": "963041020273098782",
@@ -943,11 +953,19 @@
    "lineups": {},
    "statFixes": [],
    "finance": {
-    "balance": 89500000,
+    "balance": 86000000,
     "wageCap": 100000000,
-    "wages": 14000000
+    "wages": 17500000
    },
    "transfers": [
+    {
+     "date": "2026-12-25",
+     "player": "Julle",
+     "from": "Free agents",
+     "to": "FBK",
+     "type": "Sign",
+     "fee": 3500000
+    },
     {
      "date": "2026-12-25",
      "player": "Lodin",
