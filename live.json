@@ -512,6 +512,23 @@
    "avatar": "https://cdn.discordapp.com/avatars/651450147712008192/9fa3f16a0a453ecdd2a3cc4439c0b838.png?size=256"
   },
   {
+   "id": "932259186253905980",
+   "discordId": "932259186253905980",
+   "name": "Zohorna",
+   "team": "",
+   "log": [],
+   "position": "RD",
+   "gp": 0,
+   "series": 0,
+   "goals": 0,
+   "assists": 0,
+   "wage": 0,
+   "awards": [],
+   "country": "SE",
+   "number": 67,
+   "avatar": "https://cdn.discordapp.com/avatars/932259186253905980/97fb58e6ce79e00596880c98878b24e2.png?size=256"
+  },
+  {
    "id": "963041020273098782",
    "discordId": "963041020273098782",
    "name": "xxMILOxx",
@@ -743,7 +760,7 @@
    "name": "Tappara Tampere",
    "short": "TAP",
    "abbr": "TAP",
-   "group": "",
+   "group": "A",
    "country": "",
    "flag": "",
    "color": "#0c2576",
