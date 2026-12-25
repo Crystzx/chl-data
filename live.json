@@ -1,6 +1,24 @@
 {
  "transfers": [
   {
+   "date": "2026-12-25",
+   "player": "Pooley",
+   "discordId": "651450147712008192",
+   "from": "t9",
+   "to": "",
+   "type": "Leave",
+   "fee": 0
+  },
+  {
+   "date": "2026-12-25",
+   "player": "Phengvin",
+   "discordId": "1541113811883524148",
+   "from": "",
+   "to": "t9",
+   "type": "Sign",
+   "fee": 0
+  },
+  {
    "date": "2026-12-24",
    "player": "Luca",
    "discordId": "411919908910137345",
@@ -291,30 +309,6 @@
    "avatar": "https://cdn.discordapp.com/avatars/519900636037382184/4a7fef908ad5083450c826f72a2b1c3f.png?size=256"
   },
   {
-   "id": "651450147712008192",
-   "discordId": "651450147712008192",
-   "name": "Pooley",
-   "team": "t9",
-   "log": [],
-   "position": "C",
-   "gp": 0,
-   "series": 0,
-   "goals": 0,
-   "assists": 0,
-   "wage": 3500000,
-   "awards": [
-    {
-     "name": "Champion",
-     "season": "1",
-     "note": ""
-    }
-   ],
-   "role": "manager",
-   "country": "SE",
-   "number": 12,
-   "avatar": "https://cdn.discordapp.com/avatars/651450147712008192/9fa3f16a0a453ecdd2a3cc4439c0b838.png?size=256"
-  },
-  {
    "id": "1259089385295450122",
    "discordId": "1259089385295450122",
    "name": "OlkaPolka",
@@ -403,6 +397,47 @@
    "country": "DE",
    "number": 15,
    "avatar": "https://cdn.discordapp.com/avatars/1532385286191976659/885f506e268d044c8bc0ec9c031ba9db.png?size=256"
+  },
+  {
+   "id": "1541113811883524148",
+   "discordId": "1541113811883524148",
+   "name": "Phengvin",
+   "team": "t9",
+   "log": [],
+   "position": "C, LW, RW, LD, RD, GK",
+   "gp": 0,
+   "series": 0,
+   "goals": 0,
+   "assists": 0,
+   "wage": 3500000,
+   "awards": [],
+   "role": "manager",
+   "country": "LV",
+   "number": 12,
+   "avatar": "https://cdn.discordapp.com/avatars/1541113811883524148/c2e0bcd0ebac19ae1ecf261e4ada6cad.png?size=256"
+  },
+  {
+   "id": "651450147712008192",
+   "discordId": "651450147712008192",
+   "name": "Pooley",
+   "team": "",
+   "log": [],
+   "position": "C",
+   "gp": 0,
+   "series": 0,
+   "goals": 0,
+   "assists": 0,
+   "wage": 0,
+   "awards": [
+    {
+     "name": "Champion",
+     "season": "1",
+     "note": ""
+    }
+   ],
+   "country": "SE",
+   "number": 12,
+   "avatar": "https://cdn.discordapp.com/avatars/651450147712008192/9fa3f16a0a453ecdd2a3cc4439c0b838.png?size=256"
   },
   {
    "id": "963041020273098782",
@@ -505,23 +540,6 @@
    "country": "SK",
    "number": 99,
    "avatar": "https://cdn.discordapp.com/avatars/1516462565239165058/16ca7258111ed62c119cd640a169602c.png?size=256"
-  },
-  {
-   "id": "1541113811883524148",
-   "discordId": "1541113811883524148",
-   "name": "Phengvin",
-   "team": "",
-   "log": [],
-   "position": "C, LW, RW, LD, RD, GK",
-   "gp": 0,
-   "series": 0,
-   "goals": 0,
-   "assists": 0,
-   "wage": 0,
-   "awards": [],
-   "country": "LV",
-   "number": 12,
-   "avatar": "https://cdn.discordapp.com/avatars/1541113811883524148/c2e0bcd0ebac19ae1ecf261e4ada6cad.png?size=256"
   }
  ],
  "fixtures": [],
@@ -674,9 +692,9 @@
    "country": "",
    "flag": "",
    "color": "#0c2576",
-   "gm": "Pooley",
+   "gm": "Phengvin",
    "staff": [
-    "651450147712008192"
+    "1541113811883524148"
    ],
    "lineups": {},
    "statFixes": [],
@@ -685,7 +703,24 @@
     "wageCap": 100000000,
     "wages": 3500000
    },
-   "transfers": [],
+   "transfers": [
+    {
+     "date": "2026-12-25",
+     "player": "Pooley",
+     "from": "TAP",
+     "to": "Free agents",
+     "type": "Leave",
+     "fee": 0
+    },
+    {
+     "date": "2026-12-25",
+     "player": "Phengvin",
+     "from": "Free agents",
+     "to": "TAP",
+     "type": "Sign",
+     "fee": 0
+    }
+   ],
    "logo": "https://raw.githubusercontent.com/crystzx/chl-data/main/logos/9.webp?v=ae3a820d"
   }
  ]
