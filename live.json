@@ -1,6 +1,15 @@
 {
  "transfers": [
   {
+   "date": "2026-12-26",
+   "player": "mimek dribblek",
+   "discordId": "373115385073106945",
+   "from": "",
+   "to": "t8",
+   "type": "Sign",
+   "fee": 3500000
+  },
+  {
    "date": "2026-12-25",
    "player": "Julle",
    "discordId": "900022807113658388",
@@ -246,6 +255,24 @@
    "country": "CH",
    "number": 88,
    "avatar": "https://cdn.discordapp.com/avatars/306131605813067778/e90124de77faff6b30a90a659c7d5f82.png?size=256"
+  },
+  {
+   "id": "373115385073106945",
+   "discordId": "373115385073106945",
+   "name": "mimek dribblek",
+   "team": "t8",
+   "log": [],
+   "position": "C",
+   "gp": 0,
+   "series": 0,
+   "goals": 0,
+   "assists": 0,
+   "wage": 3500000,
+   "awards": [],
+   "role": "player",
+   "country": "HR",
+   "number": 74,
+   "avatar": "https://cdn.discordapp.com/avatars/373115385073106945/11826a2244a0a3c998ee7e4528e78a87.png?size=256"
   },
   {
    "id": "409710230004563970",
@@ -624,23 +651,6 @@
    "avatar": "https://cdn.discordapp.com/avatars/1541113811883524148/5acc16841ed79a822dcb4017db4e2f40.png?size=256"
   },
   {
-   "id": "373115385073106945",
-   "discordId": "373115385073106945",
-   "name": "mimek dribblek",
-   "team": "",
-   "log": [],
-   "position": "C",
-   "gp": 0,
-   "series": 0,
-   "goals": 0,
-   "assists": 0,
-   "wage": 0,
-   "awards": [],
-   "country": "HR",
-   "number": 74,
-   "avatar": "https://cdn.discordapp.com/avatars/373115385073106945/11826a2244a0a3c998ee7e4528e78a87.png?size=256"
-  },
-  {
    "id": "429056809148350476",
    "discordId": "429056809148350476",
    "name": "overdarken",
@@ -884,11 +894,19 @@
    "lineups": {},
    "statFixes": [],
    "finance": {
-    "balance": 82500000,
+    "balance": 79000000,
     "wageCap": 100000000,
-    "wages": 21000000
+    "wages": 24500000
    },
    "transfers": [
+    {
+     "date": "2026-12-26",
+     "player": "mimek dribblek",
+     "from": "Free agents",
+     "to": "SCB",
+     "type": "Sign",
+     "fee": 3500000
+    },
     {
      "date": "2026-12-24",
      "player": "Luca",
