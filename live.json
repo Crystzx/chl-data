@@ -1,6 +1,15 @@
 {
  "transfers": [
   {
+   "date": "2026-12-27",
+   "player": "Raphinha",
+   "discordId": "1529749917738729543",
+   "from": "",
+   "to": "t9",
+   "type": "Sign",
+   "fee": 5800000
+  },
+  {
    "date": "2026-12-26",
    "player": "mimek dribblek",
    "discordId": "373115385073106945",
@@ -597,6 +606,24 @@
    "avatar": "https://cdn.discordapp.com/avatars/1516462565239165058/16ca7258111ed62c119cd640a169602c.png?size=256"
   },
   {
+   "id": "1529749917738729543",
+   "discordId": "1529749917738729543",
+   "name": "Raphinha",
+   "team": "t9",
+   "log": [],
+   "position": "RW",
+   "gp": 0,
+   "series": 0,
+   "goals": 0,
+   "assists": 0,
+   "wage": 3500000,
+   "awards": [],
+   "role": "player",
+   "country": "SK",
+   "number": 11,
+   "avatar": "https://cdn.discordapp.com/avatars/1529749917738729543/a40a120b578dbc9070ad56b57ec4d615.png?size=256"
+  },
+  {
    "id": "1532385286191976659",
    "discordId": "1532385286191976659",
    "name": "DerRiddlbrimpft",
@@ -807,23 +834,6 @@
    "country": "DE",
    "number": 29,
    "avatar": "https://cdn.discordapp.com/avatars/1503103155422888057/605586e49e4842fa15be4cf08238b6aa.png?size=256"
-  },
-  {
-   "id": "1529749917738729543",
-   "discordId": "1529749917738729543",
-   "name": "Raphinha",
-   "team": "",
-   "log": [],
-   "position": "RW,RD",
-   "gp": 0,
-   "series": 0,
-   "goals": 0,
-   "assists": 0,
-   "wage": 0,
-   "awards": [],
-   "country": "SK",
-   "number": 11,
-   "avatar": "https://cdn.discordapp.com/avatars/1529749917738729543/a40a120b578dbc9070ad56b57ec4d615.png?size=256"
   }
  ],
  "fixtures": [],
@@ -999,11 +1009,19 @@
    "lineups": {},
    "statFixes": [],
    "finance": {
-    "balance": 91000000,
+    "balance": 85200000,
     "wageCap": 100000000,
-    "wages": 10500000
+    "wages": 14000000
    },
    "transfers": [
+    {
+     "date": "2026-12-27",
+     "player": "Raphinha",
+     "from": "Free agents",
+     "to": "TAP",
+     "type": "Sign",
+     "fee": 5800000
+    },
     {
      "date": "2026-12-25",
      "player": "red",
