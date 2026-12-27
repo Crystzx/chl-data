@@ -2,6 +2,15 @@
  "transfers": [
   {
    "date": "2026-12-27",
+   "player": "Kantserov",
+   "discordId": "346625061006082050",
+   "from": "",
+   "to": "t8",
+   "type": "Sign",
+   "fee": 3500000
+  },
+  {
+   "date": "2026-12-27",
    "player": "Raphinha",
    "discordId": "1529749917738729543",
    "from": "",
@@ -264,6 +273,24 @@
    "country": "CH",
    "number": 88,
    "avatar": "https://cdn.discordapp.com/avatars/306131605813067778/e90124de77faff6b30a90a659c7d5f82.png?size=256"
+  },
+  {
+   "id": "346625061006082050",
+   "discordId": "346625061006082050",
+   "name": "Kantserov",
+   "team": "t8",
+   "log": [],
+   "position": "RD",
+   "gp": 0,
+   "series": 0,
+   "goals": 0,
+   "assists": 0,
+   "wage": 3500000,
+   "awards": [],
+   "role": "player",
+   "country": "SE",
+   "number": 80,
+   "avatar": "https://cdn.discordapp.com/avatars/346625061006082050/b7c5a4e0a6c1960fb056d38656fa46d5.png?size=256"
   },
   {
    "id": "409710230004563970",
@@ -660,23 +687,6 @@
    "avatar": "https://cdn.discordapp.com/avatars/1541113811883524148/5acc16841ed79a822dcb4017db4e2f40.png?size=256"
   },
   {
-   "id": "346625061006082050",
-   "discordId": "346625061006082050",
-   "name": "Kantserov",
-   "team": "",
-   "log": [],
-   "position": "C, LW, RW",
-   "gp": 0,
-   "series": 0,
-   "goals": 0,
-   "assists": 0,
-   "wage": 0,
-   "awards": [],
-   "country": "SE",
-   "number": 80,
-   "avatar": "https://cdn.discordapp.com/avatars/346625061006082050/b7c5a4e0a6c1960fb056d38656fa46d5.png?size=256"
-  },
-  {
    "id": "373115385073106945",
    "discordId": "373115385073106945",
    "name": "mimek dribblek",
@@ -971,11 +981,19 @@
    "lineups": {},
    "statFixes": [],
    "finance": {
-    "balance": 79000000,
+    "balance": 75500000,
     "wageCap": 100000000,
-    "wages": 21000000
+    "wages": 24500000
    },
    "transfers": [
+    {
+     "date": "2026-12-27",
+     "player": "Kantserov",
+     "from": "Free agents",
+     "to": "SCB",
+     "type": "Sign",
+     "fee": 3500000
+    },
     {
      "date": "2026-12-26",
      "player": "mimek dribblek",
