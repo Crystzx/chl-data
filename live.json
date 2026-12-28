@@ -2,6 +2,15 @@
  "transfers": [
   {
    "date": "2026-12-28",
+   "player": "xxMILOxx",
+   "discordId": "963041020273098782",
+   "from": "",
+   "to": "t8",
+   "type": "Sign",
+   "fee": 3500000
+  },
+  {
+   "date": "2026-12-28",
    "player": "Jantteri",
    "discordId": "577567928363253776",
    "from": "",
@@ -543,6 +552,24 @@
    "avatar": "https://cdn.discordapp.com/avatars/932259186253905980/97fb58e6ce79e00596880c98878b24e2.png?size=256"
   },
   {
+   "id": "963041020273098782",
+   "discordId": "963041020273098782",
+   "name": "xxMILOxx",
+   "team": "t8",
+   "log": [],
+   "position": "G",
+   "gp": 0,
+   "series": 0,
+   "goals": 0,
+   "assists": 0,
+   "wage": 3500000,
+   "awards": [],
+   "role": "player",
+   "country": "DE",
+   "number": 18,
+   "avatar": "https://cdn.discordapp.com/avatars/963041020273098782/34238630a33389ab08be292affd06885.png?size=256"
+  },
+  {
    "id": "976935349790081076",
    "discordId": "976935349790081076",
    "name": "Krausny",
@@ -815,23 +842,6 @@
    "avatar": "https://cdn.discordapp.com/avatars/661116737273593858/72186828dca1377075be627145a72300.png?size=256"
   },
   {
-   "id": "963041020273098782",
-   "discordId": "963041020273098782",
-   "name": "xxMILOxx",
-   "team": "",
-   "log": [],
-   "position": "G",
-   "gp": 0,
-   "series": 0,
-   "goals": 0,
-   "assists": 0,
-   "wage": 0,
-   "awards": [],
-   "country": "DE",
-   "number": 18,
-   "avatar": "https://cdn.discordapp.com/avatars/963041020273098782/34238630a33389ab08be292affd06885.png?size=256"
-  },
-  {
    "id": "1234248142828998667",
    "discordId": "1234248142828998667",
    "name": "SlapShot",
@@ -1001,11 +1011,19 @@
    "lineups": {},
    "statFixes": [],
    "finance": {
-    "balance": 72000000,
+    "balance": 68500000,
     "wageCap": 100000000,
-    "wages": 28000000
+    "wages": 31500000
    },
    "transfers": [
+    {
+     "date": "2026-12-28",
+     "player": "xxMILOxx",
+     "from": "Free agents",
+     "to": "SCB",
+     "type": "Sign",
+     "fee": 3500000
+    },
     {
      "date": "2026-12-28",
      "player": "Krausny",
