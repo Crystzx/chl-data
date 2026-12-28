@@ -1,6 +1,15 @@
 {
  "transfers": [
   {
+   "date": "2026-12-28",
+   "player": "Krausny",
+   "discordId": "976935349790081076",
+   "from": "",
+   "to": "t8",
+   "type": "Sign",
+   "fee": 3500000
+  },
+  {
    "date": "2026-12-27",
    "player": "Kantserov",
    "discordId": "346625061006082050",
@@ -507,6 +516,24 @@
    "avatar": "https://cdn.discordapp.com/avatars/932259186253905980/97fb58e6ce79e00596880c98878b24e2.png?size=256"
   },
   {
+   "id": "976935349790081076",
+   "discordId": "976935349790081076",
+   "name": "Krausny",
+   "team": "t8",
+   "log": [],
+   "position": "LW",
+   "gp": 0,
+   "series": 0,
+   "goals": 0,
+   "assists": 0,
+   "wage": 3500000,
+   "awards": [],
+   "role": "player",
+   "country": "CZ",
+   "number": 8,
+   "avatar": "https://cdn.discordapp.com/avatars/976935349790081076/1a5fbcc7222d89e8e9b5cdc718688c9b.png?size=256"
+  },
+  {
    "id": "1259089385295450122",
    "discordId": "1259089385295450122",
    "name": "OlkaPolka",
@@ -795,23 +822,6 @@
    "avatar": "https://cdn.discordapp.com/avatars/963041020273098782/34238630a33389ab08be292affd06885.png?size=256"
   },
   {
-   "id": "976935349790081076",
-   "discordId": "976935349790081076",
-   "name": "Krausny",
-   "team": "",
-   "log": [],
-   "position": "LW,D",
-   "gp": 0,
-   "series": 0,
-   "goals": 0,
-   "assists": 0,
-   "wage": 0,
-   "awards": [],
-   "country": "CZ",
-   "number": 8,
-   "avatar": "https://cdn.discordapp.com/avatars/976935349790081076/1a5fbcc7222d89e8e9b5cdc718688c9b.png?size=256"
-  },
-  {
    "id": "1234248142828998667",
    "discordId": "1234248142828998667",
    "name": "SlapShot",
@@ -981,11 +991,19 @@
    "lineups": {},
    "statFixes": [],
    "finance": {
-    "balance": 75500000,
+    "balance": 72000000,
     "wageCap": 100000000,
-    "wages": 24500000
+    "wages": 28000000
    },
    "transfers": [
+    {
+     "date": "2026-12-28",
+     "player": "Krausny",
+     "from": "Free agents",
+     "to": "SCB",
+     "type": "Sign",
+     "fee": 3500000
+    },
     {
      "date": "2026-12-27",
      "player": "Kantserov",
