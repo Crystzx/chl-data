@@ -4,6 +4,15 @@
    "date": "2026-12-29",
    "player": "Ramis",
    "discordId": "1430506470809534596",
+   "from": "",
+   "to": "t8",
+   "type": "Sign",
+   "fee": 3500000
+  },
+  {
+   "date": "2026-12-29",
+   "player": "Ramis",
+   "discordId": "1430506470809534596",
    "from": "t9",
    "to": "",
    "type": "Release",
@@ -678,6 +687,24 @@
    "avatar": "https://cdn.discordapp.com/avatars/1416796121702994021/9310b0abe6f6912e1d00995ff17d4a75.png?size=256"
   },
   {
+   "id": "1430506470809534596",
+   "discordId": "1430506470809534596",
+   "name": "Ramis",
+   "team": "t8",
+   "log": [],
+   "position": "RW",
+   "gp": 0,
+   "series": 0,
+   "goals": 0,
+   "assists": 0,
+   "wage": 3500000,
+   "awards": [],
+   "role": "player",
+   "country": "CZ",
+   "number": 8,
+   "avatar": "https://cdn.discordapp.com/avatars/1430506470809534596/10aa244894c72999be5f702d8c85e8fc.png?size=256"
+  },
+  {
    "id": "1502708339509825852",
    "discordId": "1502708339509825852",
    "name": "red",
@@ -928,23 +955,6 @@
    "avatar": "https://cdn.discordapp.com/avatars/1355215021906329735/c28d3962e672e6c32f6faa4e846c5a09.png?size=256"
   },
   {
-   "id": "1430506470809534596",
-   "discordId": "1430506470809534596",
-   "name": "Ramis",
-   "team": "",
-   "log": [],
-   "position": "C,W,GK",
-   "gp": 0,
-   "series": 0,
-   "goals": 0,
-   "assists": 0,
-   "wage": 0,
-   "awards": [],
-   "country": "CZ",
-   "number": 8,
-   "avatar": "https://cdn.discordapp.com/avatars/1430506470809534596/10aa244894c72999be5f702d8c85e8fc.png?size=256"
-  },
-  {
    "id": "1503103155422888057",
    "discordId": "1503103155422888057",
    "name": "ZamboniJones",
@@ -1063,11 +1073,19 @@
    "lineups": {},
    "statFixes": [],
    "finance": {
-    "balance": 68500000,
+    "balance": 65000000,
     "wageCap": 100000000,
-    "wages": 31500000
+    "wages": 35000000
    },
    "transfers": [
+    {
+     "date": "2026-12-29",
+     "player": "Ramis",
+     "from": "Free agents",
+     "to": "SCB",
+     "type": "Sign",
+     "fee": 3500000
+    },
     {
      "date": "2026-12-28",
      "player": "xxMILOxx",
