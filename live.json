@@ -1,6 +1,15 @@
 {
  "transfers": [
   {
+   "date": "2027-01-02",
+   "player": "lafa",
+   "discordId": "1109501115650805851",
+   "from": "",
+   "to": "t13",
+   "type": "Sign",
+   "fee": 3500000
+  },
+  {
    "date": "2026-12-29",
    "player": "Ramis",
    "discordId": "1430506470809534596",
@@ -651,6 +660,24 @@
    "avatar": "https://cdn.discordapp.com/avatars/1004104002725740604/9fe945751217573d425d6e9329d826fa.png?size=256"
   },
   {
+   "id": "1109501115650805851",
+   "discordId": "1109501115650805851",
+   "name": "lafa",
+   "team": "t13",
+   "log": [],
+   "position": "G",
+   "gp": 0,
+   "series": 0,
+   "goals": 0,
+   "assists": 0,
+   "wage": 3500000,
+   "awards": [],
+   "role": "player",
+   "country": "SE",
+   "number": 3,
+   "avatar": "https://cdn.discordapp.com/avatars/1109501115650805851/4fd58fa60e4b75eb1fa461dbfe45c876.png?size=256"
+  },
+  {
    "id": "1259089385295450122",
    "discordId": "1259089385295450122",
    "name": "OlkaPolka",
@@ -938,23 +965,6 @@
    "country": "FR",
    "number": 63,
    "avatar": "https://cdn.discordapp.com/avatars/661116737273593858/72186828dca1377075be627145a72300.png?size=256"
-  },
-  {
-   "id": "1109501115650805851",
-   "discordId": "1109501115650805851",
-   "name": "lafa",
-   "team": "",
-   "log": [],
-   "position": "GK",
-   "gp": 0,
-   "series": 0,
-   "goals": 0,
-   "assists": 0,
-   "wage": 0,
-   "awards": [],
-   "country": "SE",
-   "number": 3,
-   "avatar": "https://cdn.discordapp.com/avatars/1109501115650805851/4fd58fa60e4b75eb1fa461dbfe45c876.png?size=256"
   },
   {
    "id": "1234248142828998667",
@@ -1397,11 +1407,20 @@
    "lineups": {},
    "statFixes": [],
    "finance": {
-    "balance": 100000000,
+    "balance": 96500000,
     "wageCap": 100000000,
-    "wages": 3500000
+    "wages": 7000000
    },
-   "transfers": [],
+   "transfers": [
+    {
+     "date": "2027-01-02",
+     "player": "lafa",
+     "from": "Free agents",
+     "to": "IFB",
+     "type": "Sign",
+     "fee": 3500000
+    }
+   ],
    "logo": "https://raw.githubusercontent.com/crystzx/chl-data/main/logos/13.png?v=b75bbec7"
   }
  ]
