@@ -525,6 +525,24 @@
    "avatar": "https://cdn.discordapp.com/avatars/593179892519010344/ad5c5f30d28b6d90819f49bd603e1e18.png?size=256"
   },
   {
+   "id": "830093285632376862",
+   "discordId": "830093285632376862",
+   "name": "Kasta",
+   "team": "t13",
+   "log": [],
+   "position": "LD, RD, G, ATT/DEF",
+   "gp": 0,
+   "series": 0,
+   "goals": 0,
+   "assists": 0,
+   "wage": 3500000,
+   "awards": [],
+   "role": "manager",
+   "country": "SE",
+   "number": 15,
+   "avatar": "https://cdn.discordapp.com/avatars/830093285632376862/3ec89b365ff29e7df5fa5e19422593f0.png?size=256"
+  },
+  {
    "id": "900022807113658388",
    "discordId": "900022807113658388",
    "name": "Julle",
@@ -920,6 +938,23 @@
    "country": "FR",
    "number": 63,
    "avatar": "https://cdn.discordapp.com/avatars/661116737273593858/72186828dca1377075be627145a72300.png?size=256"
+  },
+  {
+   "id": "1109501115650805851",
+   "discordId": "1109501115650805851",
+   "name": "lafa",
+   "team": "",
+   "log": [],
+   "position": "GK",
+   "gp": 0,
+   "series": 0,
+   "goals": 0,
+   "assists": 0,
+   "wage": 0,
+   "awards": [],
+   "country": "SE",
+   "number": 3,
+   "avatar": "https://cdn.discordapp.com/avatars/1109501115650805851/4fd58fa60e4b75eb1fa461dbfe45c876.png?size=256"
   },
   {
    "id": "1234248142828998667",
@@ -1345,6 +1380,29 @@
    },
    "transfers": [],
    "logo": "https://raw.githubusercontent.com/crystzx/chl-data/main/logos/12.png?v=7a6d0a66"
+  },
+  {
+   "id": "t13",
+   "name": "IF Björklöven",
+   "short": "IFB",
+   "abbr": "IFB",
+   "group": "B",
+   "country": "",
+   "flag": "",
+   "color": "#016243",
+   "gm": "Kasta",
+   "staff": [
+    "830093285632376862"
+   ],
+   "lineups": {},
+   "statFixes": [],
+   "finance": {
+    "balance": 100000000,
+    "wageCap": 100000000,
+    "wages": 3500000
+   },
+   "transfers": [],
+   "logo": "https://raw.githubusercontent.com/crystzx/chl-data/main/logos/13.png?v=b75bbec7"
   }
  ]
 }
